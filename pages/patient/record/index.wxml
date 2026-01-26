@@ -1,0 +1,20 @@
+<!-- pages/patient/record/index.wxml -->
+<view class="container">
+  <view wx:if="{{recordType === 'exam'}}">
+    <text>体检报告录入</text>
+    <button bindtap="takePhoto">拍照录入</button>
+    <textarea placeholder="或文字录入" bindinput="inputExam" value="{{examReport}}"></textarea>
+  </view>
+  <view wx:elif="{{recordType === 'habit'}}">
+    <text>生活习惯记录</text>
+    <input placeholder="运动量" data-key="exercise" bindinput="inputHabit" value="{{habit.exercise}}"/>
+    <input placeholder="日照时长" data-key="sun" bindinput="inputHabit" value="{{habit.sun}}"/>
+    <input placeholder="饮食情况" data-key="diet" bindinput="inputHabit" value="{{habit.diet}}"/>
+  </view>
+  <view wx:else>
+    <text>用药记录</text>
+    <input placeholder="服用时间" data-key="time" bindinput="inputMedicine" value="{{medicine.time}}"/>
+    <input placeholder="种类" data-key="type" bindinput="inputMedicine" value="{{medicine.type}}"/>
+  </view>
+  <button bindtap="saveRecord">保存</button>
+</view>

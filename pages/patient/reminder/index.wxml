@@ -1,0 +1,17 @@
+<!-- pages/patient/reminder/index.wxml -->
+<view class="container">
+  <view class="add-reminder">
+    <picker mode="selector" range="{{['饮食', '运动', '用药', '复查']}}" value="{{0}}" bindchange="changeType">
+      <view class="picker">选择类型：{{newReminder.type}}</view>
+    </picker>
+    <input placeholder="提醒时间" data-key="time" bindinput="inputReminder" value="{{newReminder.time}}"/>
+    <input placeholder="提醒内容" data-key="message" bindinput="inputReminder" value="{{newReminder.message}}"/>
+    <button bindtap="addReminder">添加提醒</button>
+  </view>
+  <view class="reminder-list">
+    <view wx:for="{{reminders}}" wx:key="*" class="reminder-item">
+      <text>{{item.type}} - {{item.time}} - {{item.message}}</text>
+      <button bindtap="deleteReminder" data-index="{{index}}">删除</button>
+    </view>
+  </view>
+</view>

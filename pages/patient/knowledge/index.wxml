@@ -1,0 +1,13 @@
+<!-- pages/patient/knowledge/index.wxml -->
+<view class="container">
+  <view class="categories">
+    <button wx:for="{{categories}}" wx:key="*" bindtap="selectCategory" data-category="{{item}}" class="{{selectedCategory === item ? 'active' : ''}}">{{item}}</button>
+  </view>
+  <view class="articles">
+    <view wx:for="{{articles}}" wx:key="title" class="article">
+      <text class="title">{{item.title}}</text>
+      <text class="content">{{item.content}}</text>
+      <text class="source">{{item.source}}</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,40 @@
+/* pages/patient/knowledge/index.wxss */
+.container {
+  padding: 20px;
+}
+
+.categories {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.categories button {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.categories .active {
+  background-color: #007aff;
+  color: white;
+}
+
+.article {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.content {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.source {
+  font-size: 14px;
+  color: gray;
+}

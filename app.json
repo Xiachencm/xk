@@ -1,0 +1,39 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/patient/index",
+    "pages/patient/record/index",
+    "pages/patient/knowledge/index",
+    "pages/patient/reminder/index",
+    "pages/patient/chart/index",
+    "pages/doctor/index",
+    "pages/doctor/manage/index",
+    "pages/admin/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "骨质疏松健康管理",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/patient/index",
+        "text": "患者端"
+      },
+      {
+        "pagePath": "pages/doctor/index",
+        "text": "医护端"
+      },
+      {
+        "pagePath": "pages/admin/index",
+        "text": "管理员端"
+      }
+    ]
+  }
+}

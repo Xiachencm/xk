@@ -1,0 +1,11 @@
+/* pages/index/index.wxss */
+.container {
+  padding: 20px;
+}
+
+.compliance-notice {
+  font-weight: bold;
+  font-size: 16px;
+  color: red;
+  margin-bottom: 20px;
+}

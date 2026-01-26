@@ -1,0 +1,19 @@
+/* pages/doctor/manage/index.wxss */
+.container {
+  padding: 20px;
+}
+
+.patient {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+input {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+button {
+  margin: 10px 0;
+}

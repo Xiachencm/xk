@@ -1,0 +1,11 @@
+<!-- pages/patient/chart/index.wxml -->
+<view class="container">
+  <view class="chart">
+    <text>运动时长统计（分钟/天）</text>
+    <view wx:for="{{exerciseData}}" wx:key="*" class="bar" style="height: {{item * 2}}px;">{{item}}</view>
+  </view>
+  <view class="chart">
+    <text>饮食记录频次（次/天）</text>
+    <view wx:for="{{dietData}}" wx:key="*" class="bar" style="height: {{item * 10}}px;">{{item}}</view>
+  </view>
+</view>

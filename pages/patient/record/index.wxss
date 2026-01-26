@@ -1,0 +1,13 @@
+/* pages/patient/record/index.wxss */
+.container {
+  padding: 20px;
+}
+
+input, textarea {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+button {
+  margin: 15px 0;
+}

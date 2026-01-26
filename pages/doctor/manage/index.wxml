@@ -1,0 +1,10 @@
+<!-- pages/doctor/manage/index.wxml -->
+<view class="container">
+  <view wx:for="{{patients}}" wx:key="id" class="patient">
+    <text>{{item.name}}</text>
+    <text>记录：{{item.records}}</text>
+    <text>报告：{{item.reports}}</text>
+    <input placeholder="留言" bindinput="inputMessage" value="{{message}}"/>
+    <button bindtap="sendMessage">发送留言</button>
+  </view>
+</view>

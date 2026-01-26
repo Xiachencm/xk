@@ -1,0 +1,8 @@
+<!-- pages/index/index.wxml -->
+<view class="container">
+  <view class="compliance-notice">{{complianceNotice}}</view>
+  <text>欢迎使用骨质疏松健康管理小程序</text>
+  <button bindtap="navigateToPatient">进入患者端</button>
+  <button bindtap="navigateToDoctor">进入医护端</button>
+  <button bindtap="navigateToAdmin">进入管理员端</button>
+</view>

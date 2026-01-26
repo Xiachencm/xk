@@ -1,0 +1,30 @@
+/* app.wxss */
+.container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 200rpx 0;
+  box-sizing: border-box;
+}
+
+/* 老年友好样式 */
+button {
+  font-size: 16px;
+  margin: 15px;
+  padding: 10px 20px;
+}
+
+text {
+  font-size: 16px;
+}
+
+/* 合规提示 */
+.compliance-notice {
+  font-weight: bold;
+  font-size: 16px;
+  color: red;
+  text-align: center;
+  margin: 10px;
+}

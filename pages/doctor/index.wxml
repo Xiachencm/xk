@@ -1,0 +1,7 @@
+<!-- pages/doctor/index.wxml -->
+<view class="container">
+  <view class="compliance-notice">本小程序为健康管理辅助工具，不提供医疗诊断、治疗服务，健康问题请咨询专业医生</view>
+  <button bindtap="managePatient">患者管理</button>
+  <button bindtap="pushKnowledge">科普推送</button>
+  <button bindtap="archiveVisit">随访存档</button>
+</view>

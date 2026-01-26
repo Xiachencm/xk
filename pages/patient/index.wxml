@@ -1,0 +1,9 @@
+<!-- pages/patient/index.wxml -->
+<view class="container">
+  <view class="compliance-notice">本小程序为健康管理辅助工具，不提供医疗诊断、治疗服务，健康问题请咨询专业医生</view>
+  <button bindtap="recordInfo">信息记录</button>
+  <button bindtap="viewKnowledge">科普查阅</button>
+  <button bindtap="setReminder">生活提醒</button>
+  <button bindtap="shareMood">心情分享</button>
+  <button bindtap="viewData">数据查看</button>
+</view>
