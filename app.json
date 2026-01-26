@@ -20,19 +20,27 @@
     "list": [
       {
         "pagePath": "pages/index/index",
-        "text": "首页"
+        "text": "首页",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home_active.png"
       },
       {
         "pagePath": "pages/patient/index",
-        "text": "患者端"
+        "text": "患者端",
+        "iconPath": "images/patient.png",
+        "selectedIconPath": "images/patient_active.png"
       },
       {
         "pagePath": "pages/doctor/index",
-        "text": "医护端"
+        "text": "医护端",
+        "iconPath": "images/doctor.png",
+        "selectedIconPath": "images/doctor_active.png"
       },
       {
         "pagePath": "pages/admin/index",
-        "text": "管理员端"
+        "text": "管理员端",
+        "iconPath": "images/admin.png",
+        "selectedIconPath": "images/admin_active.png"
       }
     ]
   }
